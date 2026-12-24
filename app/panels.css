@@ -1,0 +1,186 @@
+dialog {
+  background: #15181d;
+  color: #fff;
+  border: 1px solid #393d45;
+  width: min(650px, 94vw);
+  max-height: 90dvh;
+  padding: 0;
+  border-radius: 18px;
+  box-shadow: 0 25px 80px #0009;
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: #000a;
+  backdrop-filter: blur(7px);
+}
+.panel {
+  padding: clamp(18px, 4vw, 34px);
+  overflow-wrap: anywhere;
+}
+.panel-top,
+.saved {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: space-between;
+}
+.panel-top {
+  margin-bottom: 18px;
+}
+.panel-top h2 {
+  font-size: 1.55rem;
+  outline: none;
+}
+.panel-top button,
+.remove {
+  height: 40px;
+  width: 40px;
+  background: #ffffff0c;
+  border-radius: 50%;
+}
+.panel p,
+.prose p {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--soft);
+  margin: 12px 0 18px;
+}
+.panel .error {
+  color: #ffb2a4;
+}
+.panel h3 {
+  font-size: 1.52rem;
+  margin-top: 16px;
+}
+.panel small {
+  color: var(--soft);
+}
+.reg {
+  border-radius: 5px;
+  background: var(--yellow);
+  color: #121214;
+  font:
+    700 1.65rem/1 'Barlow Condensed',
+    sans-serif;
+  padding: 6px 14px 8px;
+  letter-spacing: 0.035em;
+}
+.saved {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+.recheck {
+  flex: 1;
+  justify-content: start;
+  font-size: 0.9rem;
+}
+.recheck .reg {
+  margin-right: auto;
+}
+.panel .compact {
+  font-size: 0.95rem;
+  padding: 14px 20px;
+  margin-top: 22px;
+}
+.empty {
+  padding: 34px 12px;
+  text-align: center;
+  background: #1d2127;
+  border-radius: 10px;
+}
+.empty svg {
+  color: var(--yellow);
+  display: block;
+  margin: 0 auto 12px;
+}
+.spin {
+  animation: rotate 1s linear infinite;
+}
+@keyframes rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.prose {
+  margin: 0 auto;
+  padding: 68px 6% 100px;
+  max-width: 1040px;
+  min-height: 65vh;
+}
+.prose h1 {
+  font-size: clamp(2.7rem, 5vw, 4.3rem);
+}
+.prose h2 {
+  margin-top: 38px;
+  font-size: 1.5rem;
+}
+.prose p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+.prose .inline {
+  width: fit-content;
+  margin: 0 0 40px;
+}
+.prose details {
+  margin-top: 14px;
+}
+.prose summary {
+  font-size: 1.16rem;
+  padding-block: 14px;
+}
+.calculator {
+  margin: 32px 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 32px;
+  padding: 26px;
+  background: var(--surface);
+  border-radius: 16px;
+}
+.calculator label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 0.95rem;
+  font-weight: 540;
+}
+.calculator input {
+  background: #101114;
+  width: 100%;
+  border: 1px solid #50545b;
+  border-radius: 6px;
+  padding: 12px;
+}
+.calculator output {
+  padding: 18px;
+  background: var(--yellow);
+  color: #121314;
+  border-radius: 8px;
+  display: grid;
+  gap: 5px;
+  font-weight: 550;
+  align-content: center;
+  grid-area: 1/2/4/3;
+}
+.calculator strong {
+  font-size: clamp(1.5rem, 4.3vw, 3rem);
+  letter-spacing: -0.03em;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 620px) {
+  .calculator {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+  .calculator output {
+    grid-area: auto;
+  }
+  .reg {
+    font-size: 1.32rem;
+    padding: 6px 9px;
+  }
+  .panel h3 {
+    font-size: 1.27rem;
+  }
+}
